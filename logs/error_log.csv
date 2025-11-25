@@ -1,0 +1,6 @@
+timestamp,batch_id,message
+2025-11-15 01:18:05,20251115011805,"File transformed thiếu cột bắt buộc: ['price', 'area_m2', 'listing_date', 'city', 'district', 'ward', 'street', 'full_address', 'property_type', 'legal_status', 'ingest_batch_id']"
+2025-11-15 01:32:03,20251115013203,Error during DW load: Failed processing format-parameters; Python 'natype' cannot be converted to a MySQL type
+2025-11-15 01:41:25,20251115014125,Error during DW load: Failed processing format-parameters; Python 'natype' cannot be converted to a MySQL type
+2025-11-15 02:09:43,20251115020943,Error during DW load: 1054 (42S22): Unknown column 'full_date' in 'where clause'
+2025-11-15 02:56:11,20251115025611,Error during DW load: 1062 (23000): Duplicate entry '0' for key 'PRIMARY'

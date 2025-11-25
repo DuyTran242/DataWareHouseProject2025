@@ -1,0 +1,9 @@
+timestamp,task,error,status
+2025-11-15 18:54:34.358016,aggregate,Không tìm thấy file transformed nào!,FAILED
+2025-11-15 19:09:51.371110,aggregate,'district',FAILED
+2025-11-15 19:27:39.677506,aggregate,Không tìm thấy cấu hình DB: control,FAILED
+2025-11-15 19:31:31.702444,aggregate,avg_price_all_2025-11-15.csv,SUCCESS
+2025-11-16T17:31:21.653730,aggregate,SUCCESS,combined_listings_2025-11-14.csv,"['avg_price_by_district.csv', 'trend_analysis.csv', 'district_overview.csv', 'data_mart_summary.csv']"
+2025-11-17T06:00:17.353256,aggregate,FAILED,'str' object has no attribute 'cursor'
+2025-11-17T06:08:46.262936,aggregate,SUCCESS,combined_listings_2025-11-14.csv,"['d:\\DW_RealEstate_ETL\\data\\aggregate\\avg_price_all_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\avg_price_by_district_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\district_overview_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\trend_analysis_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\data_mart_summary_2025-11-17.csv']"
+2025-11-17T08:40:04.672045,aggregate,SUCCESS,combined_listings_2025-11-17.csv,"['d:\\DW_RealEstate_ETL\\data\\aggregate\\avg_price_all_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\avg_price_by_district_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\district_overview_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\trend_analysis_2025-11-17.csv', 'd:\\DW_RealEstate_ETL\\data\\aggregate\\data_mart_summary_2025-11-17.csv']"

@@ -1,0 +1,30 @@
+{
+  "controller_db": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "control"
+  },
+  "staging_db": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "staging_db"
+  },
+  "warehouse_db": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "dw_real_estate"
+  },
+  "datamart_db": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "datamart_real_estate"
+  }
+}

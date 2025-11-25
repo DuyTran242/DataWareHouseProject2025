@@ -1,0 +1,15 @@
+location_id,city,district,ward,street,full_address,hash_key
+1,Hồ Chí Minh,Quận 9,,,"Quận 9, Hồ Chí Minh",e6460c76e7531bf9687daf1f8f6727d3be1cbce85e3994e16140351a9d4ae5d6
+2,Hồ Chí Minh,,,Bình Chánh,"Bình Chánh, Hồ Chí Minh",be73edd68eba71e673ea1f610b0fc4901f69cd9ba7de617041c89d0f6e8d2701
+3,Hồ Chí Minh,Quận 7,,,"Quận 7, Hồ Chí Minh",efae80e6e50add641120fcdbacac957aad30a2c7d00cce2bd6c7943e34d5461b
+4,Quận 2,Quận 2,,An Khánh,"An Khánh, Quận 2",ef89fab7e1946c91c24323378519a895ab86b185358959f2cb3849405f95e662
+5,Quận 2,Quận 2,,Thủ Thiêm,"Thủ Thiêm, Quận 2",e7b5b8fb7f724864f7f191f85d7a3cf3a45daed3e5e5ba68d2d8fb0443c711ea
+6,Quận 7,Quận 7,,Phú Thuận,"Phú Thuận, Quận 7",d91805e0c3b5b6de777abdb4009abdeccc085b2c9e31a50a11c1861d7983ca7d
+7,Quận 9,Quận 9,,Long Bình,"Long Bình, Quận 9",675a323bbcb62399461e0579f422c7bbb5d913c6959963a7608976a233ada5f2
+8,Bình Chánh,,,Tân Túc,"Tân Túc, Bình Chánh",3e4096a7551e03eeb3616b81a388c9531f8667e247288cb68ff3be1bc2dca36f
+9,Hồ Chí Minh,,,Bình Thạnh,"Bình Thạnh, Hồ Chí Minh",69e56dabb1c803feafee8245ddd2b6c818167ab286bf638b5a44b22222f0ad15
+10,Hồ Chí Minh,Quận 2,,,"Quận 2, Hồ Chí Minh",aec65a3525c0d64371bdc07fabbb8b3ac0d3fe76214e8457f10cbd5d9efc51f2
+11,Hồ Chí Minh,Quận 4,,,"Quận 4, Hồ Chí Minh",a58534a0b13e4aac406c3f775314b7cf0d042f740eae4e2c3c79d7a6559125e2
+12,Hồ Chí Minh,,,Tân Phú,"Tân Phú, Hồ Chí Minh",eaa187a7cb93da4422746864b772601124f1f5e48e78df85602ac08e2a44717e
+13,Hồ Chí Minh,,,Bình Tân,"Bình Tân, Hồ Chí Minh",602665238c2c75cf8275b3c7ef9ae5d46b676d6324f5fabdd614aae2797e6e59
+14,Hồ Chí Minh,Quận 8,,,"Quận 8, Hồ Chí Minh",15bc078f7af78c50265f38329a626749a6f0494c7b8a5832424c6849ea7cfb9f

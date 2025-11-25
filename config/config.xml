@@ -1,0 +1,7 @@
+<etl_config>
+    <workflow_name>daily_real_estate_etl</workflow_name>
+    <description>ETL pipeline bất động sản chạy hàng ngày</description>
+    <trigger_type>cron</trigger_type>
+    <schedule>0 3 * * *</schedule>
+    <email_notification>duyanh@example.com</email_notification>
+</etl_config>

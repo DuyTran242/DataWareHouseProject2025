@@ -1,0 +1,6 @@
+timestamp,batch_id,file,staging_count,inserted,status,message
+2025-11-15 01:32:03,20251115013203,combined_listings_2025-11-14.csv,30,0,FAIL,Error during DW load: Failed processing format-parameters; Python 'natype' cannot be converted to a MySQL type
+2025-11-15 01:41:25,20251115014125,combined_listings_2025-11-14.csv,30,0,FAIL,Error during DW load: Failed processing format-parameters; Python 'natype' cannot be converted to a MySQL type
+2025-11-15 02:09:43,20251115020943,combined_listings_2025-11-14.csv,30,0,FAIL,Error during DW load: 1054 (42S22): Unknown column 'full_date' in 'where clause'
+2025-11-15 02:56:11,20251115025611,combined_listings_2025-11-14.csv,30,1,FAIL,Error during DW load: 1062 (23000): Duplicate entry '0' for key 'PRIMARY'
+2025-11-15 02:59:13,20251115025913,combined_listings_2025-11-14.csv,30,30,SUCCESS,DW load completed

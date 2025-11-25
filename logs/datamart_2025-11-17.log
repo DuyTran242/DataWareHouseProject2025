@@ -1,0 +1,4 @@
+[2025-11-17 12:34:04] [FAILED] get_connection() missing 1 required positional argument: 'db_key'
+[2025-11-17 12:43:49] [FAILED] [Errno 2] No such file or directory: "d:\\DW_RealEstate_ETL\\data\\aggregate\\avg_price_by_district_('2025-11-17', ['avg_price_all_2025-11-17.csv', 'avg_price_by_district_2025-11-17.csv', 'data_mart_summary_2025-11-17.csv', 'district_overview_2025-11-17.csv', 'trend_analysis_2025-11-17.csv']).csv"
+[2025-11-17 14:16:30] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17
+[2025-11-17 15:42:48] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17

@@ -1,0 +1,43 @@
+{
+  "property": {
+    "columns": {
+      "property_id": "INT",
+      "title": "VARCHAR(255)",
+      "price": "FLOAT",
+      "area": "FLOAT",
+      "unit": "VARCHAR(50)",
+      "address": "VARCHAR(255)",
+      "district": "VARCHAR(100)",
+      "city": "VARCHAR(100)",
+      "property_type": "VARCHAR(100)",
+      "bedrooms": "INT",
+      "bathrooms": "INT",
+      "floor": "INT",
+      "direction": "VARCHAR(50)",
+      "url": "TEXT",
+      "date_posted": "DATE"
+    },
+    "primary_key": "property_id"
+  },
+  "agent": {
+    "columns": {
+      "agent_id": "INT",
+      "name": "VARCHAR(100)",
+      "phone": "VARCHAR(20)",
+      "email": "VARCHAR(100)",
+      "agency_name": "VARCHAR(100)"
+    },
+    "primary_key": "agent_id"
+  },
+  "transaction": {
+    "columns": {
+      "transaction_id": "INT",
+      "property_id": "INT",
+      "agent_id": "INT",
+      "price": "FLOAT",
+      "transaction_date": "DATE"
+    },
+    "primary_key": "transaction_id"
+  }
+}
+

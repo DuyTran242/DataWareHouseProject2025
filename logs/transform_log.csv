@@ -1,0 +1,21 @@
+2025-11-14 17:58:53,Loaded 30 records from 1 file(s)
+2025-11-14 17:58:53,Transformed 30 records (before: 30)
+2025-11-14 17:58:53,Saved transformed CSV: data/transformed\combined_listings_2025-11-14.csv
+2025-11-14 17:58:53,Archived batdongsan_clean.csv to data/archive\2025-11-14
+2025-11-14 17:58:56,Profiling report failed: Couldn't find space to draw. Either the Canvas size is too small or too much of the image is masked out.
+2025-11-14 18:08:09,Loaded 30 records from 1 file(s)
+2025-11-14 18:08:09,Transformed 30 records (before: 30)
+2025-11-14 18:08:09,Saved transformed CSV: data/transformed\combined_listings_2025-11-14.csv
+2025-11-14 18:08:09,Archived batdongsan_clean.csv to data/archive\2025-11-14
+2025-11-14 18:10:21,Loaded 30 records from 1 file(s)
+2025-11-14 18:10:21,Transformed 30 records (before: 30)
+2025-11-14 18:10:22,Saved transformed CSV: data/transformed\combined_listings_2025-11-14.csv
+2025-11-14 18:10:22,Archived batdongsan_clean.csv to data/archive\2025-11-14
+2025-11-14 18:12:08,Loaded 30 records from 1 file(s)
+2025-11-14 18:12:08,Transformed 30 records (before: 30)
+2025-11-14 18:12:08,Saved transformed CSV: data/transformed\combined_listings_2025-11-14.csv
+2025-11-14 18:12:08,Archived batdongsan_clean.csv to data/archive\2025-11-14
+2025-11-17 07:20:59,Loaded 30 records from 1 file(s)
+2025-11-17 07:20:59,Transformed 30 records (before: 30)
+2025-11-17 07:20:59,Saved transformed CSV: data/transformed\combined_listings_2025-11-17.csv
+2025-11-17 07:20:59,Archived batdongsan_clean.csv to data/archive\2025-11-17

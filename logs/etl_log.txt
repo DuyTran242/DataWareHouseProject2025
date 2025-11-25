@@ -1,0 +1,1 @@
+[2025-11-12 13:47:49]  ETL Job Started | job_id=JOB_AA5A78EF | batch_id=BATCH_2DF01B8A

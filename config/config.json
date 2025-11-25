@@ -1,0 +1,89 @@
+{
+  "project_info": {
+    "project_name": "ETL Data Warehouse for Real Estate",
+    "version": "1.0.0",
+    "author": "DuyAnh",
+    "description": "Hệ thống ETL tự động thu thập, xử lý và lưu trữ dữ liệu bất động sản Việt Nam"
+  },
+
+  "source": {
+    "type": "web_scraping",
+    "websites": [
+      "https://batdongsan.com.vn/",
+      "https://alonhadat.com.vn/",
+      "https://muaban.vn/"
+    ],
+    "retry_attempts": 3,
+    "timeout_seconds": 10,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+
+  "paths": {
+    "raw": "data/raw/",
+    "staging": "data/staging/",
+    "transformed": "data/transformed/",
+    "aggregate": "data/aggregate/",
+    "warehouse": "data/warehouse/",
+    "datamart": "data/datamart/",
+    "archive": "data/archive/",
+    "logs": "logs/",
+    "reports": "reports/"
+  },
+
+  "extract": {
+    "enabled": true,
+    "schedule": "daily",
+    "run_time": "03:00",
+    "max_records": 1000,
+    "save_format": "csv"
+  },
+
+  "validate": {
+    "enabled": true,
+    "schema_file": "config/schema_definition.json",
+    "check_nulls": true,
+    "check_types": true,
+    "check_duplicates": true
+  },
+
+  "transform": {
+    "enabled": true,
+    "clean_text": true,
+    "normalize_price": true,
+    "convert_area_to_m2": true,
+    "standardize_location": true,
+    "remove_outliers": true
+  },
+
+  "load": {
+    "enabled": true,
+    "batch_size": 1000,
+    "commit_each": true,
+    "staging_table": "stg_real_estate",
+    "warehouse_schema": "dw_real_estate"
+  },
+
+  "aggregate": {
+    "enabled": true,
+    "metrics": ["avg_price", "median_price", "count_listing", "area_range"]
+  },
+
+  "datamart": {
+    "enabled": true,
+    "tables": ["price_summary", "trend_analysis", "district_overview"],
+    "export_format": "csv"
+  },
+
+  "monitoring": {
+    "enabled": true,
+    "log_file": "logs/etl_summary.log",
+    "email_alerts": true,
+    "alert_recipients": ["admin@realestate.vn"]
+  },
+
+  "report": {
+    "generate_profiling_report": true,
+    "generate_pdf_summary": true,
+    "generate_error_stats": true
+  }
+}

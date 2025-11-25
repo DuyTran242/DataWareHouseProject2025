@@ -1,0 +1,20 @@
+[2025-11-24 00:06:53] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 00:06:53] [FAILED] [WinError 3] The system cannot find the path specified: 'd:\\DW_RealEstate_ETL\\aggregate'
+[2025-11-24 00:20:20] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 00:20:20] [FAILED] [WinError 3] The system cannot find the path specified: 'd:\\DW_RealEstate_ETL\\aggregate'
+[2025-11-24 00:29:10] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 00:58:36] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 01:00:52] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 01:05:20] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 01:16:53] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 01:18:18] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:06:41] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:06:41] [FAILED] [WinError 3] The system cannot find the path specified: 'd:\\DW_RealEstate_ETL\\aggregate'
+[2025-11-24 02:07:32] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:07:33] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17
+[2025-11-24 02:09:12] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:09:12] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17
+[2025-11-24 02:09:49] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:09:49] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17
+[2025-11-24 02:13:20] [INFO] Bỏ qua file không cần load: avg_price_all_2025-11-17.csv
+[2025-11-24 02:13:20] [SUCCESS] Load DataMart thành công cho ngày 2025-11-17
